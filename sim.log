@@ -1,0 +1,38 @@
+simulator_script:22:1: F401 'xyz' imported but unused
+# simulator_script:27:1: F401 'foo' imported but unused
+simulator_script:32:1: E265 block comment should start with '# '
+simulator_script:36:1: E265 block comment should start with '# '
+simulator_script:43:1: F401 'bar.test' imported but unused
+simulator_script:43:1: F401 'bar.xyz' imported but unused
+simulator_script:67:25: E116 unexpected indentation (comment)
+simulator_script:67:25: E265 block comment should start with '# '
+simulator_script:69:21: E128 continuation line under-indented for visual indent
+simulator_script:70:21: E116 unexpected indentation (comment)
+simulator_script:70:21: E265 block comment should start with '# '
+simulator_script:76:25: E261 at least two spaces before inline comment
+simulator_script:76:26: E262 inline comment should start with '# '
+simulator_script:85:1: C901 'main' is too complex (12)
+simulator_script:87:5: E266 too many leading '#' for block comment
+simulator_script:114:47: E261 at least two spaces before inline comment
+simulator_script:114:48: E262 inline comment should start with '# '
+simulator_script:115:1: W293 blank line contains whitespace
+simulator_script:119:31: E261 at least two spaces before inline comment
+simulator_script:119:32: E262 inline comment should start with '# '
+simulator_script:121:21: F841 local variable 'goo' is assigned to but never used
+simulator_script:123:21: F841 local variable 'zoo' is assigned to but never used
+simulator_script:125:21: F841 local variable 'foo' is assigned to but never used
+simulator_script:127:9: E265 block comment should start with '# '
+simulator_script:133:47: E261 at least two spaces before inline comment
+simulator_script:133:48: E262 inline comment should start with '# '
+simulator_script:134:34: E261 at least two spaces before inline comment
+simulator_script:134:35: E262 inline comment should start with '# '
+simulator_script:138:45: E261 at least two spaces before inline comment
+simulator_script:138:46: E262 inline comment should start with '# '
+simulator_script:144:1: W299 EOL whitespace
+simulator_script:144:1: W293 blank line contains whitespace
+simulator_script:148:1: W293 blank line contains whitespace
+simulator_script:161:1: W293 blank line contains whitespace
+simulator_script:165:1: W293 blank line contains whitespace
+simulator_script:175:13: E265 block comment should start with '# '
+simulator_script:176:13: F841 local variable 'abc' is assigned to but never used
+simulator_script:191:5: F841 local variable 'date' is assigned to but never used
